@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retargetingface"
+version = "1.0.0"
+description = "Transfer facial expressions across rigs with one shared expression code"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+    "numpy>=1.24,<3",
+    "safetensors>=0.4.5",
+    "torch>=2.7,<3",
+]
+
+[project.optional-dependencies]
+images = ["pillow>=10", "transformers>=4.56,<5", "torchvision>=0.22"]
+
+[project.scripts]
+retargetingface = "retargetingface.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+retargetingface = ["weights.json"]

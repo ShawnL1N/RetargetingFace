@@ -1,0 +1,91 @@
+{
+  "flame": {
+    "dimension": 55,
+    "expression_indices": [
+      0,
+      49
+    ],
+    "jaw_axis_angle_indices": [
+      50,
+      52
+    ],
+    "eyelid_indices": [
+      53,
+      54
+    ],
+    "schema": "smirk55"
+  },
+  "arkit": {
+    "dimension": 51,
+    "ordered_names": [
+      "browDownLeft",
+      "browDownRight",
+      "browInnerUp",
+      "browOuterUpLeft",
+      "browOuterUpRight",
+      "cheekPuff",
+      "cheekSquintLeft",
+      "cheekSquintRight",
+      "eyeBlinkLeft",
+      "eyeBlinkRight",
+      "eyeLookDownLeft",
+      "eyeLookDownRight",
+      "eyeLookInLeft",
+      "eyeLookInRight",
+      "eyeLookOutLeft",
+      "eyeLookOutRight",
+      "eyeLookUpLeft",
+      "eyeLookUpRight",
+      "eyeSquintLeft",
+      "eyeSquintRight",
+      "eyeWideLeft",
+      "eyeWideRight",
+      "jawForward",
+      "jawLeft",
+      "jawOpen",
+      "jawRight",
+      "mouthClose",
+      "mouthDimpleLeft",
+      "mouthDimpleRight",
+      "mouthFrownLeft",
+      "mouthFrownRight",
+      "mouthFunnel",
+      "mouthLeft",
+      "mouthLowerDownLeft",
+      "mouthLowerDownRight",
+      "mouthPressLeft",
+      "mouthPressRight",
+      "mouthPucker",
+      "mouthRight",
+      "mouthRollLower",
+      "mouthRollUpper",
+      "mouthShrugLower",
+      "mouthShrugUpper",
+      "mouthSmileLeft",
+      "mouthSmileRight",
+      "mouthStretchLeft",
+      "mouthStretchRight",
+      "mouthUpperUpLeft",
+      "mouthUpperUpRight",
+      "noseSneerLeft",
+      "noseSneerRight"
+    ],
+    "neutral": "all zeros",
+    "range": [
+      0,
+      1
+    ]
+  },
+  "gnm": {
+    "dimension": 383,
+    "order": "GNM expression basis, in native order"
+  },
+  "mhr": {
+    "dimension": 72,
+    "order": "MHR facial controls, in native order",
+    "range": [
+      0,
+      2
+    ]
+  }
+}
